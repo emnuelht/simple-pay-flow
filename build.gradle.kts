@@ -18,6 +18,9 @@ repositories {
 }
 
 dependencies {
+	implementation("com.google.zxing:core:3.5.4")
+	implementation("com.google.zxing:javase:3.5.4")
+
 	implementation("org.springframework.boot:spring-boot-starter-data-jpa")
 	implementation("org.springframework.boot:spring-boot-starter-webmvc")
 	implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1")
