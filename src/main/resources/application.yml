@@ -1,3 +1,14 @@
+app:
+    endpoint-default: /api/v1
+    pix:
+        key: email@teste.com
+        merchant-name: LOJA EXEMPLO
+        merchant-city: SAO LUIS
+        expiration: 30s
+
 spring:
     application:
         name: SimplePayFlow
+    jpa:
+        hibernate:
+            ddl-auto: update
